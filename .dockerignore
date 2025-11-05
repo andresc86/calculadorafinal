@@ -1,5 +1,7 @@
 node_modules
 dist
-.vscode
 .git
-.env
+.gitignore
+Dockerfile
+Dockerfile.dev
+README.md
